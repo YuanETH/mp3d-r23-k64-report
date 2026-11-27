@@ -1,0 +1,4 @@
+MP3D K64 正式数据发版报告
+冻结清单 SHA256：5dccfe70524ed5ed57f64f00e9abcaa1a929897cc316e982f9544992f75c55f8
+训练索引 SHA256：dd6989a202bb688906530e96d3dcaa9dda5bdf67f5f4da5dc2d57c87ed1a5308
+本次未拟合码本；策略训练效果和真机效果尚未验证。

@@ -1,0 +1,28 @@
+{
+  "status": "released_data",
+  "freeze_sha256": "5dccfe70524ed5ed57f64f00e9abcaa1a929897cc316e982f9544992f75c55f8",
+  "staged_index_sha256": "dd6989a202bb688906530e96d3dcaa9dda5bdf67f5f4da5dc2d57c87ed1a5308",
+  "codebook_sha256": "f0cc68c7892d8b43b1c1a9aa5a309db0b9053b6864b3fd73f96aa94d8249950b",
+  "encoder_files_sha256": {
+    "ENCODER.json": "e7afee76e48c04fa4fec4afb21febdfee351b897e4a76cd925d50bfbf1d7c471",
+    "_window_encoder_native.so": "405bf53c0554a201142f08b7b1c3928e25a1ffcc1e595f8f43278df277e68e18",
+    "window_encoder.cpp": "3431b6d4a1ed237fc35cfe37d5c576a1cfbbf811e85e5c43864407bbb12f91c7",
+    "window_encoder.py": "ed5e5babcd5729a7a8623278e7a9d6038c42c34456c562dea8ce57b517810444"
+  },
+  "full_part_verification_sha256": "4659a7518c6b229aab260614159ee53a676b7cfff4f671d1b472f674aa406cc7",
+  "real_batch_verification_sha256": "48b5b59750919c6ce60886e9e00816997ad2c1795e39e7ff8dfafabb50c5cc14",
+  "real_batch_checks": "actual decoded pixels against independent sequential FFmpeg decode; retained history, identity, GT action, codec-to-token mapping and sample uniqueness",
+  "real_batch_runs": [
+    {
+      "workers": 0,
+      "batch_size": 4
+    },
+    {
+      "workers": 2,
+      "batch_size": 4
+    }
+  ],
+  "scope": "全量分片、真实图像 batch 和数量总账已通过；不代表策略训练效果或真机效果。训练节点访问依赖及公网页面验收另行记录。",
+  "training_index_sha256": "dd6989a202bb688906530e96d3dcaa9dda5bdf67f5f4da5dc2d57c87ed1a5308",
+  "release_manifest_sha256": "9de14aa0177494b18a0a8f8fda99e22ab01e3aba44cc92df0de1ee04058791d8"
+}

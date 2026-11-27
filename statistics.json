@@ -1,0 +1,4164 @@
+{
+  "accounting": {
+    "dataset": "mp3d",
+    "split": "train",
+    "raw_completed_trajectories": 1010010,
+    "raw_frames": 84699836,
+    "collection_final_status_counts": {
+      "completed": 1010010,
+      "dropped": 541,
+      "failed": 4,
+      "pending": 5294
+    },
+    "qc_filtered_trajectories": 214162,
+    "qc_kept_trajectories": 795848,
+    "qc_kept_raw_frames": 66301677,
+    "qc_primary_reasons": {
+      "hard_error": 196916,
+      "keep": 795848,
+      "score_below_7": 7910,
+      "suspicious_unresolved": 9336
+    },
+    "rule_hits_multilabel": {
+      "black_component_gt_10pct": 125175,
+      "terminal_reversal_gt_10_deg": 23896,
+      "terminal_total_gt_95_deg": 64808,
+      "ai_reported_visual_anomaly_unresolved": 10599,
+      "low_contrast": 12316,
+      "visual_structure_tearing": 4,
+      "visual_anomaly_unresolved": 4
+    },
+    "deduplicated_trajectories": 0,
+    "unresolved_gt_trajectories": 0,
+    "encoded_trajectories": 795848,
+    "encoded_source_frames": 66301677,
+    "merged_skipped_frames": 18501012,
+    "encoded_samples": 47800665,
+    "stop_count": 795848,
+    "encoding_failures": 0,
+    "scope": "编码失败会中止构建；此总账只对应完整通过的已验证暂存索引。去重为零仅在冻结的精确重复检查通过时成立。"
+  },
+  "quality": {
+    "before": {
+      "trajectories": 1010010,
+      "metrics": {
+        "route_length_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 20.132737438437474,
+          "p50": 16.93841651476611,
+          "p95": 47.86666013235348,
+          "bin_edges": [
+            0,
+            1,
+            3,
+            5,
+            10,
+            20,
+            40,
+            80,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            410,
+            84531,
+            179306,
+            332357,
+            319882,
+            92159,
+            1365
+          ],
+          "bin_fractions": [
+            0.0,
+            0.0004059365748853972,
+            0.08369323076009148,
+            0.17752893535707567,
+            0.32906307858338035,
+            0.3167117157255869,
+            0.09124563123137394,
+            0.0013514717676062612
+          ]
+        },
+        "duration_s": {
+          "unit": "s",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 41.43019673072544,
+          "p50": 38.0,
+          "p95": 83.0,
+          "bin_edges": [
+            0,
+            2,
+            5,
+            10,
+            20,
+            40,
+            80,
+            160,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            15,
+            16786,
+            141183,
+            378157,
+            412609,
+            61257,
+            3
+          ],
+          "bin_fractions": [
+            0.0,
+            1.4851338105563311e-05,
+            0.016619637429332382,
+            0.139783764517183,
+            0.37440916426570037,
+            0.40851971762655814,
+            0.06064989455549945,
+            2.970267621112662e-06
+          ],
+          "sum": 41844913.0
+        },
+        "raw_frames": {
+          "unit": "frames",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 83.86039346145088,
+          "p50": 77.0,
+          "p95": 167.0,
+          "bin_edges": [
+            0,
+            10,
+            20,
+            40,
+            80,
+            160,
+            320,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            14914,
+            134312,
+            377703,
+            420068,
+            63010,
+            3
+          ],
+          "bin_fractions": [
+            0.0,
+            0.014766190433758082,
+            0.13298086157562797,
+            0.3739596637657053,
+            0.4159047930218513,
+            0.062385520935436284,
+            2.970267621112662e-06
+          ]
+        },
+        "raw_motion_actions": {
+          "unit": "actions",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 82.86039346145088,
+          "p50": 76.0,
+          "p95": 166.0,
+          "bin_edges": [
+            0,
+            10,
+            20,
+            40,
+            80,
+            160,
+            320,
+            "∞"
+          ],
+          "bin_counts": [
+            15,
+            16786,
+            141183,
+            378157,
+            412609,
+            61257,
+            3
+          ],
+          "bin_fractions": [
+            1.4851338105563311e-05,
+            0.016619637429332382,
+            0.139783764517183,
+            0.37440916426570037,
+            0.40851971762655814,
+            0.06064989455549945,
+            2.970267621112662e-06
+          ]
+        },
+        "quality_score": {
+          "unit": "score",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 7.944108058336056,
+          "p50": 8.57,
+          "p95": 9.82,
+          "bin_edges": [
+            0,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            "∞"
+          ],
+          "bin_counts": [
+            196916,
+            135,
+            7775,
+            131610,
+            463455,
+            207584,
+            2535
+          ],
+          "bin_fractions": [
+            0.194964406293007,
+            0.0001336620429500698,
+            0.007697943584716983,
+            0.1303056405382125,
+            0.45886179344758965,
+            0.20552667795368362,
+            0.0025098761398401996
+          ]
+        },
+        "mean_speed_mps": {
+          "unit": "m/s",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 0.46394257994736426,
+          "p50": 0.4383994216361679,
+          "p95": 0.7455736924007833,
+          "bin_edges": [
+            0,
+            0.05,
+            0.1,
+            0.25,
+            0.5,
+            1,
+            1.5,
+            2,
+            3,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            0,
+            44396,
+            609148,
+            353058,
+            3373,
+            35,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            0.0,
+            0.04395600043563925,
+            0.603110860288512,
+            0.34955891525826477,
+            0.00333957089533767,
+            3.465312224631439e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "speed_cv": {
+          "unit": "ratio",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 1.0757655545784786,
+          "p50": 1.073170423906999,
+          "p95": 1.2644875519332297,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            60,
+            5873,
+            230449,
+            772039,
+            1589,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            5.9405352422253243e-05,
+            0.005814793912931555,
+            0.2281650676725973,
+            0.7643874813120662,
+            0.0015732517499826735,
+            0.0,
+            0.0
+          ]
+        },
+        "body_heading_error95_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 0.10939335050716296,
+          "p50": 8.301247718619776e-13,
+          "p95": 3.829387836482074e-12,
+          "bin_edges": [
+            0,
+            5,
+            10,
+            20,
+            30,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            1003632,
+            1625,
+            2766,
+            1987,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.9936852110375145,
+            0.0016088949614360254,
+            0.0027385867466658744,
+            0.00196730725438362,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "camera_body_angle_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 4.807986156083531,
+          "p50": 4.807986156083533,
+          "p95": 4.807986156083533,
+          "bin_edges": [
+            0,
+            2,
+            5,
+            10,
+            20,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            1010010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "terminal_reversal_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 0.7508005731408418,
+          "p50": 6.515714311964832e-15,
+          "p95": 2.309082698742513e-12,
+          "bin_edges": [
+            0,
+            1,
+            3,
+            5,
+            10,
+            20,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            969682,
+            3728,
+            3493,
+            9211,
+            17899,
+            876,
+            4626,
+            495,
+            0
+          ],
+          "bin_fractions": [
+            0.9600716824585895,
+            0.0036910525638360015,
+            0.0034583816001821765,
+            0.009119711686022911,
+            0.01772160671676518,
+            0.0008673181453648974,
+            0.004580152671755725,
+            0.0004900941574835893,
+            0.0
+          ]
+        },
+        "terminal_cumulative_turn_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 35.40193615721888,
+          "p50": 30.33488247605559,
+          "p95": 98.70911898626179,
+          "bin_edges": [
+            0,
+            15,
+            30,
+            45,
+            60,
+            75,
+            95,
+            135,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            459581,
+            43866,
+            82074,
+            114808,
+            119583,
+            125290,
+            63817,
+            991,
+            0
+          ],
+          "bin_fractions": [
+            0.45502618785952614,
+            0.043431253155909344,
+            0.08126058157840022,
+            0.1136701616815675,
+            0.11839783764517182,
+            0.12404827674973515,
+            0.06318452292551559,
+            0.000981178404174216,
+            0.0
+          ]
+        },
+        "black_area_fraction": {
+          "unit": "fraction",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 0.049678014309401775,
+          "p50": 0.005642361111111111,
+          "p95": 0.2864583333333333,
+          "bin_edges": [
+            0,
+            0.01,
+            0.03,
+            0.05,
+            0.08,
+            0.1,
+            0.2,
+            0.4,
+            0.6,
+            1.000001
+          ],
+          "bin_counts": [
+            605583,
+            162793,
+            58048,
+            40441,
+            17970,
+            51507,
+            41467,
+            16914,
+            15287
+          ],
+          "bin_fractions": [
+            0.5995811922654232,
+            0.16117959228126455,
+            0.05747269829011594,
+            0.040040197621805725,
+            0.017791903050464845,
+            0.050996524786883296,
+            0.04105602914822626,
+            0.01674636884783319,
+            0.015135493707983089
+          ]
+        },
+        "stop_to_target_xy_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 0.8252536283662012,
+          "p50": 0.9250373840332031,
+          "p95": 1.0,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            5,
+            "∞"
+          ],
+          "bin_counts": [
+            54708,
+            68245,
+            79354,
+            673047,
+            134656,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.05416580033861051,
+            0.06756863793427788,
+            0.07856753893525807,
+            0.6663765705290047,
+            0.1333214522628489,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "stop_to_target_3d_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 1010010,
+          "missing": 0,
+          "mean": 1.0016934945397669,
+          "p50": 0.9658563689965398,
+          "p95": 1.8625981723618676,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            5,
+            "∞"
+          ],
+          "bin_counts": [
+            52181,
+            47740,
+            53193,
+            476392,
+            302704,
+            31824,
+            37046,
+            8894,
+            36
+          ],
+          "bin_fractions": [
+            0.05166384491242661,
+            0.04726685874397283,
+            0.05266581518994862,
+            0.47167057751903446,
+            0.29970396332709576,
+            0.03150859892476312,
+            0.036678844763913226,
+            0.008805853407392006,
+            3.564321145335195e-05
+          ]
+        }
+      },
+      "goal_categories": [
+        {
+          "type": "object",
+          "category": "door",
+          "count": 123176
+        },
+        {
+          "type": "object",
+          "category": "window",
+          "count": 115413
+        },
+        {
+          "type": "object",
+          "category": "chair",
+          "count": 96270
+        },
+        {
+          "type": "object",
+          "category": "window#frame",
+          "count": 50501
+        },
+        {
+          "type": "object",
+          "category": "picture",
+          "count": 45614
+        },
+        {
+          "type": "object",
+          "category": "cabinet",
+          "count": 33330
+        },
+        {
+          "type": "object",
+          "category": "table",
+          "count": 32336
+        },
+        {
+          "type": "object",
+          "category": "desk",
+          "count": 31091
+        },
+        {
+          "type": "object",
+          "category": "pillow",
+          "count": 29737
+        },
+        {
+          "type": "object",
+          "category": "column",
+          "count": 28074
+        },
+        {
+          "type": "object",
+          "category": "plant",
+          "count": 23550
+        },
+        {
+          "type": "object",
+          "category": "curtain",
+          "count": 22974
+        },
+        {
+          "type": "object",
+          "category": "shelf",
+          "count": 18913
+        },
+        {
+          "type": "object",
+          "category": "lamp",
+          "count": 16452
+        },
+        {
+          "type": "object",
+          "category": "ceiling#light",
+          "count": 15801
+        },
+        {
+          "type": "object",
+          "category": "dining#chair",
+          "count": 14647
+        },
+        {
+          "type": "object",
+          "category": "mirror",
+          "count": 14185
+        },
+        {
+          "type": "object",
+          "category": "sink",
+          "count": 13625
+        },
+        {
+          "type": "object",
+          "category": "armchair",
+          "count": 13431
+        },
+        {
+          "type": "object",
+          "category": "office#chair",
+          "count": 12548
+        },
+        {
+          "type": "object",
+          "category": "painting",
+          "count": 10111
+        },
+        {
+          "type": "object",
+          "category": "kitchen#cabinet",
+          "count": 9839
+        },
+        {
+          "type": "region",
+          "category": "office",
+          "count": 9768
+        },
+        {
+          "type": "object",
+          "category": "sofa#chair",
+          "count": 9617
+        },
+        {
+          "type": "object",
+          "category": "towel",
+          "count": 9409
+        },
+        {
+          "type": "object",
+          "category": "stool",
+          "count": 9328
+        },
+        {
+          "type": "object",
+          "category": "coffee#table",
+          "count": 8816
+        },
+        {
+          "type": "region",
+          "category": "bedroom",
+          "count": 8305
+        },
+        {
+          "type": "object",
+          "category": "nightstand",
+          "count": 8175
+        },
+        {
+          "type": "object",
+          "category": "monitor",
+          "count": 7106
+        },
+        {
+          "type": "object",
+          "category": "countertop",
+          "count": 6836
+        },
+        {
+          "type": "object",
+          "category": "pillar",
+          "count": 6773
+        },
+        {
+          "type": "object",
+          "category": "tv",
+          "count": 6744
+        },
+        {
+          "type": "object",
+          "category": "bed",
+          "count": 6591
+        },
+        {
+          "type": "object",
+          "category": "bench",
+          "count": 5574
+        },
+        {
+          "type": "object",
+          "category": "fireplace",
+          "count": 5122
+        },
+        {
+          "type": "object",
+          "category": "toilet",
+          "count": 4965
+        },
+        {
+          "type": "object",
+          "category": "printer",
+          "count": 4783
+        },
+        {
+          "type": "object",
+          "category": "cushion",
+          "count": 4659
+        },
+        {
+          "type": "object",
+          "category": "side#table",
+          "count": 4644
+        },
+        {
+          "type": "region",
+          "category": "bathroom",
+          "count": 4330
+        },
+        {
+          "type": "region",
+          "category": "living room",
+          "count": 4075
+        },
+        {
+          "type": "object",
+          "category": "counter",
+          "count": 4022
+        },
+        {
+          "type": "object",
+          "category": "handrail",
+          "count": 3791
+        },
+        {
+          "type": "object",
+          "category": "fan",
+          "count": 3726
+        },
+        {
+          "type": "object",
+          "category": "refrigerator",
+          "count": 3671
+        },
+        {
+          "type": "object",
+          "category": "bookshelf",
+          "count": 3596
+        },
+        {
+          "type": "object",
+          "category": "clothes",
+          "count": 3566
+        },
+        {
+          "type": "region",
+          "category": "kitchen",
+          "count": 3376
+        },
+        {
+          "type": "object",
+          "category": "stairs",
+          "count": 3233
+        },
+        {
+          "type": "region",
+          "category": "entryway/foyer/lobby",
+          "count": 3119
+        },
+        {
+          "type": "region",
+          "category": "dining room",
+          "count": 3065
+        },
+        {
+          "type": "object",
+          "category": "dining#table",
+          "count": 2957
+        },
+        {
+          "type": "object",
+          "category": "bathtub",
+          "count": 2765
+        },
+        {
+          "type": "object",
+          "category": "microwave",
+          "count": 2693
+        },
+        {
+          "type": "object",
+          "category": "washbasin",
+          "count": 2633
+        },
+        {
+          "type": "object",
+          "category": "stove",
+          "count": 2557
+        },
+        {
+          "type": "object",
+          "category": "shower#wall",
+          "count": 2539
+        },
+        {
+          "type": "region",
+          "category": "familyroom/lounge",
+          "count": 2529
+        },
+        {
+          "type": "region",
+          "category": "lounge",
+          "count": 2494
+        },
+        {
+          "type": "object",
+          "category": "oven",
+          "count": 2484
+        },
+        {
+          "type": "object",
+          "category": "sofa",
+          "count": 2333
+        },
+        {
+          "type": "object",
+          "category": "ceiling#fan",
+          "count": 2247
+        },
+        {
+          "type": "object",
+          "category": "table#lamp",
+          "count": 1920
+        },
+        {
+          "type": "region",
+          "category": "meetingroom/conferenceroom",
+          "count": 1866
+        },
+        {
+          "type": "object",
+          "category": "wardrobe",
+          "count": 1834
+        },
+        {
+          "type": "object",
+          "category": "step",
+          "count": 1775
+        },
+        {
+          "type": "object",
+          "category": "dresser",
+          "count": 1771
+        },
+        {
+          "type": "object",
+          "category": "whiteboard",
+          "count": 1767
+        },
+        {
+          "type": "region",
+          "category": "porch/terrace/deck",
+          "count": 1665
+        },
+        {
+          "type": "object",
+          "category": "footstool",
+          "count": 1606
+        },
+        {
+          "type": "object",
+          "category": "dishwasher",
+          "count": 1570
+        },
+        {
+          "type": "object",
+          "category": "chest#of#drawers",
+          "count": 1488
+        },
+        {
+          "type": "object",
+          "category": "chandelier",
+          "count": 1444
+        },
+        {
+          "type": "object",
+          "category": "tv#stand",
+          "count": 1181
+        },
+        {
+          "type": "region",
+          "category": "laundryroom/mudroom",
+          "count": 1163
+        },
+        {
+          "type": "object",
+          "category": "shelving",
+          "count": 1153
+        },
+        {
+          "type": "region",
+          "category": "spa/sauna",
+          "count": 1135
+        },
+        {
+          "type": "object",
+          "category": "blinds",
+          "count": 1113
+        },
+        {
+          "type": "object",
+          "category": "wall#sconce",
+          "count": 977
+        },
+        {
+          "type": "object",
+          "category": "glass#partition",
+          "count": 955
+        },
+        {
+          "type": "object",
+          "category": "railing",
+          "count": 857
+        },
+        {
+          "type": "object",
+          "category": "pedestal",
+          "count": 770
+        },
+        {
+          "type": "object",
+          "category": "pew",
+          "count": 680
+        },
+        {
+          "type": "object",
+          "category": "shower#door",
+          "count": 674
+        },
+        {
+          "type": "object",
+          "category": "fence",
+          "count": 669
+        },
+        {
+          "type": "region",
+          "category": "classroom",
+          "count": 642
+        },
+        {
+          "type": "object",
+          "category": "computer#tower",
+          "count": 626
+        },
+        {
+          "type": "object",
+          "category": "rack",
+          "count": 613
+        },
+        {
+          "type": "region",
+          "category": "garage",
+          "count": 576
+        },
+        {
+          "type": "object",
+          "category": "screen",
+          "count": 554
+        },
+        {
+          "type": "region",
+          "category": "rec/game",
+          "count": 496
+        },
+        {
+          "type": "object",
+          "category": "showerhead",
+          "count": 476
+        },
+        {
+          "type": "object",
+          "category": "air#conditioner",
+          "count": 403
+        },
+        {
+          "type": "object",
+          "category": "shower#curtain",
+          "count": 393
+        },
+        {
+          "type": "object",
+          "category": "cupboard",
+          "count": 343
+        },
+        {
+          "type": "object",
+          "category": "range#hood",
+          "count": 337
+        },
+        {
+          "type": "object",
+          "category": "folding#chair",
+          "count": 325
+        },
+        {
+          "type": "object",
+          "category": "computer",
+          "count": 312
+        },
+        {
+          "type": "region",
+          "category": "workout/gym/exercise",
+          "count": 256
+        },
+        {
+          "type": "region",
+          "category": "utilityroom/toolroom",
+          "count": 255
+        },
+        {
+          "type": "object",
+          "category": "air#purifier",
+          "count": 241
+        },
+        {
+          "type": "object",
+          "category": "vanity#cabinet",
+          "count": 240
+        },
+        {
+          "type": "object",
+          "category": "dress",
+          "count": 234
+        },
+        {
+          "type": "region",
+          "category": "balcony",
+          "count": 227
+        },
+        {
+          "type": "object",
+          "category": "altar",
+          "count": 217
+        },
+        {
+          "type": "object",
+          "category": "shower",
+          "count": 214
+        },
+        {
+          "type": "object",
+          "category": "beanbag#chair",
+          "count": 188
+        },
+        {
+          "type": "object",
+          "category": "wall#cabinet",
+          "count": 171
+        },
+        {
+          "type": "object",
+          "category": "sewing#machine",
+          "count": 166
+        },
+        {
+          "type": "object",
+          "category": "planter",
+          "count": 153
+        },
+        {
+          "type": "object",
+          "category": "display#cabinet",
+          "count": 121
+        },
+        {
+          "type": "region",
+          "category": "library",
+          "count": 104
+        },
+        {
+          "type": "object",
+          "category": "cooktop",
+          "count": 85
+        },
+        {
+          "type": "object",
+          "category": "window#blind",
+          "count": 61
+        },
+        {
+          "type": "object",
+          "category": "room#divider",
+          "count": 49
+        },
+        {
+          "type": "object",
+          "category": "bar#counter",
+          "count": 34
+        },
+        {
+          "type": "object",
+          "category": "lectern",
+          "count": 33
+        },
+        {
+          "type": "object",
+          "category": "stair",
+          "count": 32
+        },
+        {
+          "type": "object",
+          "category": "flower#arrangement",
+          "count": 32
+        },
+        {
+          "type": "object",
+          "category": "bookcase",
+          "count": 31
+        },
+        {
+          "type": "object",
+          "category": "toaster",
+          "count": 30
+        },
+        {
+          "type": "object",
+          "category": "coffee#maker",
+          "count": 23
+        },
+        {
+          "type": "object",
+          "category": "flower#basket",
+          "count": 22
+        },
+        {
+          "type": "object",
+          "category": "glass#door",
+          "count": 18
+        },
+        {
+          "type": "object",
+          "category": "plant#stand",
+          "count": 5
+        },
+        {
+          "type": "object",
+          "category": "wall#panel",
+          "count": 2
+        },
+        {
+          "type": "object",
+          "category": "bathrobe",
+          "count": 2
+        },
+        {
+          "type": "object",
+          "category": "vacuum#cleaner",
+          "count": 1
+        }
+      ],
+      "rule_hits_multilabel": {
+        "black_component_gt_10pct": 125175,
+        "terminal_reversal_gt_10_deg": 23896,
+        "terminal_total_gt_95_deg": 64808,
+        "ai_reported_visual_anomaly_unresolved": 10599,
+        "low_contrast": 12316,
+        "visual_structure_tearing": 4,
+        "visual_anomaly_unresolved": 4
+      }
+    },
+    "after": {
+      "trajectories": 795848,
+      "metrics": {
+        "route_length_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 20.16332210839825,
+          "p50": 16.85013950812861,
+          "p95": 48.26718892903493,
+          "bin_edges": [
+            0,
+            1,
+            3,
+            5,
+            10,
+            20,
+            40,
+            80,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            306,
+            67255,
+            142629,
+            261006,
+            249400,
+            74187,
+            1065
+          ],
+          "bin_fractions": [
+            0.0,
+            0.0003844955318100944,
+            0.08450734311074476,
+            0.17921638302791487,
+            0.3279596103778611,
+            0.3133764236386848,
+            0.09321754907972377,
+            0.0013381952332606225
+          ]
+        },
+        "duration_s": {
+          "unit": "s",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 41.15473620590867,
+          "p50": 38.0,
+          "p95": 82.5,
+          "bin_edges": [
+            0,
+            2,
+            5,
+            10,
+            20,
+            40,
+            80,
+            160,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            14,
+            13681,
+            112082,
+            299564,
+            324064,
+            46440,
+            3
+          ],
+          "bin_fractions": [
+            0.0,
+            1.7591298840984712e-05,
+            0.017190468531679416,
+            0.14083342547823202,
+            0.3764085604286246,
+            0.4071933334003478,
+            0.058352851298237855,
+            3.7695640373538664e-06
+          ],
+          "sum": 32752914.5
+        },
+        "raw_frames": {
+          "unit": "frames",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 83.30947241181734,
+          "p50": 77.0,
+          "p95": 166.0,
+          "bin_edges": [
+            0,
+            10,
+            20,
+            40,
+            80,
+            160,
+            320,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            12118,
+            106760,
+            299198,
+            330000,
+            47769,
+            3
+          ],
+          "bin_fractions": [
+            0.0,
+            0.015226525668218052,
+            0.13414621887596626,
+            0.3759486736160674,
+            0.4146520441089253,
+            0.06002276816678562,
+            3.7695640373538664e-06
+          ]
+        },
+        "raw_motion_actions": {
+          "unit": "actions",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 82.30947241181734,
+          "p50": 76.0,
+          "p95": 165.0,
+          "bin_edges": [
+            0,
+            10,
+            20,
+            40,
+            80,
+            160,
+            320,
+            "∞"
+          ],
+          "bin_counts": [
+            14,
+            13681,
+            112082,
+            299564,
+            324064,
+            46440,
+            3
+          ],
+          "bin_fractions": [
+            1.7591298840984712e-05,
+            0.017190468531679416,
+            0.14083342547823202,
+            0.3764085604286246,
+            0.4071933334003478,
+            0.058352851298237855,
+            3.7695640373538664e-06
+          ]
+        },
+        "quality_score": {
+          "unit": "score",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 8.722118545249847,
+          "p50": 8.77,
+          "p95": 9.84,
+          "bin_edges": [
+            0,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            0,
+            0,
+            128368,
+            458801,
+            206145,
+            2534
+          ],
+          "bin_fractions": [
+            0.0,
+            0.0,
+            0.0,
+            0.1612971321156804,
+            0.5764932499673304,
+            0.25902559282677096,
+            0.0031840250902182327
+          ]
+        },
+        "mean_speed_mps": {
+          "unit": "m/s",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 0.46632421579240724,
+          "p50": 0.4397857046343955,
+          "p95": 0.7506013391432428,
+          "bin_edges": [
+            0,
+            0.05,
+            0.1,
+            0.25,
+            0.5,
+            1,
+            1.5,
+            2,
+            3,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            0,
+            33832,
+            475570,
+            283815,
+            2608,
+            23,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            0.0,
+            0.04251063017058534,
+            0.5975638564147928,
+            0.35661960575386253,
+            0.003277007669806295,
+            2.889999095304631e-05,
+            0.0,
+            0.0
+          ]
+        },
+        "speed_cv": {
+          "unit": "ratio",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 1.0713438711390637,
+          "p50": 1.0692632227994312,
+          "p95": 1.2569642663268683,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            30,
+            4699,
+            190355,
+            599909,
+            855,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            3.7695640373538665e-05,
+            0.00590439380384194,
+            0.23918512077683177,
+            0.7537984640283069,
+            0.001074325750645852,
+            0.0,
+            0.0
+          ]
+        },
+        "body_heading_error95_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 0.10292250966943457,
+          "p50": 8.348956038841731e-13,
+          "p95": 3.879135609500026e-12,
+          "bin_edges": [
+            0,
+            5,
+            10,
+            20,
+            30,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            791157,
+            1129,
+            2027,
+            1535,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.9941056583669243,
+            0.0014186125993908385,
+            0.002546968767905429,
+            0.001928760265779395,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "camera_body_angle_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 4.807986156083532,
+          "p50": 4.807986156083533,
+          "p95": 4.807986156083533,
+          "bin_edges": [
+            0,
+            2,
+            5,
+            10,
+            20,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            0,
+            795848,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "terminal_reversal_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 0.05299181373279444,
+          "p50": 0.0,
+          "p95": 1.0177774980683254e-12,
+          "bin_edges": [
+            0,
+            1,
+            3,
+            5,
+            10,
+            20,
+            45,
+            90,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            787120,
+            2531,
+            2342,
+            3855,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.9890330816939918,
+            0.0031802555261808787,
+            0.002942772991827585,
+            0.004843889787999719,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "terminal_cumulative_turn_deg": {
+          "unit": "degrees",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 29.708226358268107,
+          "p50": 19.249970034443557,
+          "p95": 85.105854025198,
+          "bin_edges": [
+            0,
+            15,
+            30,
+            45,
+            60,
+            75,
+            95,
+            135,
+            180,
+            "∞"
+          ],
+          "bin_counts": [
+            392040,
+            38379,
+            71780,
+            98085,
+            98823,
+            96741,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.4926066284014033,
+            0.04822403272986801,
+            0.09019310220042018,
+            0.12324589620128466,
+            0.12417320895447372,
+            0.12155713151255014,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "black_area_fraction": {
+          "unit": "fraction",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 0.012018864451642916,
+          "p50": 0.00390625,
+          "p95": 0.05642361111111111,
+          "bin_edges": [
+            0,
+            0.01,
+            0.03,
+            0.05,
+            0.08,
+            0.1,
+            0.2,
+            0.4,
+            0.6,
+            1.000001
+          ],
+          "bin_counts": [
+            547064,
+            147223,
+            51746,
+            34966,
+            14849,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.6873975935103186,
+            0.18498884209044944,
+            0.06501995355897106,
+            0.0439355253767051,
+            0.018658085463555855,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "stop_to_target_xy_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 0.8272046914567301,
+          "p50": 0.9280280121225045,
+          "p95": 1.0,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            5,
+            "∞"
+          ],
+          "bin_counts": [
+            44374,
+            50945,
+            59965,
+            533689,
+            106875,
+            0,
+            0,
+            0,
+            0
+          ],
+          "bin_fractions": [
+            0.055756878197846825,
+            0.06401347996099757,
+            0.07534730249997487,
+            0.6705916205104492,
+            0.1342907188307315,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "stop_to_target_3d_m": {
+          "unit": "m",
+          "level": "trajectory",
+          "valid": 795848,
+          "missing": 0,
+          "mean": 1.0051770919052112,
+          "p50": 0.9661233161909812,
+          "p95": 1.9116509047952086,
+          "bin_edges": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1,
+            1.5,
+            2,
+            3,
+            5,
+            "∞"
+          ],
+          "bin_counts": [
+            42553,
+            35904,
+            39414,
+            376335,
+            239209,
+            25095,
+            30167,
+            7142,
+            29
+          ],
+          "bin_fractions": [
+            0.053468752827173026,
+            0.04511414239905107,
+            0.0495245323227551,
+            0.47287296066585577,
+            0.3005712146037937,
+            0.03153240317246509,
+            0.0379054794382847,
+            0.00897407545159377,
+            3.6439119027754044e-05
+          ]
+        }
+      },
+      "goal_categories": [
+        {
+          "type": "object",
+          "category": "door",
+          "count": 97043
+        },
+        {
+          "type": "object",
+          "category": "window",
+          "count": 96793
+        },
+        {
+          "type": "object",
+          "category": "chair",
+          "count": 72938
+        },
+        {
+          "type": "object",
+          "category": "window#frame",
+          "count": 41375
+        },
+        {
+          "type": "object",
+          "category": "picture",
+          "count": 36347
+        },
+        {
+          "type": "object",
+          "category": "desk",
+          "count": 27157
+        },
+        {
+          "type": "object",
+          "category": "cabinet",
+          "count": 26445
+        },
+        {
+          "type": "object",
+          "category": "table",
+          "count": 25320
+        },
+        {
+          "type": "object",
+          "category": "column",
+          "count": 22946
+        },
+        {
+          "type": "object",
+          "category": "pillow",
+          "count": 20436
+        },
+        {
+          "type": "object",
+          "category": "curtain",
+          "count": 19294
+        },
+        {
+          "type": "object",
+          "category": "shelf",
+          "count": 15218
+        },
+        {
+          "type": "object",
+          "category": "ceiling#light",
+          "count": 13504
+        },
+        {
+          "type": "object",
+          "category": "lamp",
+          "count": 13277
+        },
+        {
+          "type": "object",
+          "category": "plant",
+          "count": 12420
+        },
+        {
+          "type": "object",
+          "category": "dining#chair",
+          "count": 11235
+        },
+        {
+          "type": "object",
+          "category": "office#chair",
+          "count": 10945
+        },
+        {
+          "type": "object",
+          "category": "sink",
+          "count": 10614
+        },
+        {
+          "type": "object",
+          "category": "mirror",
+          "count": 10208
+        },
+        {
+          "type": "object",
+          "category": "armchair",
+          "count": 10073
+        },
+        {
+          "type": "region",
+          "category": "office",
+          "count": 9357
+        },
+        {
+          "type": "object",
+          "category": "painting",
+          "count": 8037
+        },
+        {
+          "type": "object",
+          "category": "kitchen#cabinet",
+          "count": 7511
+        },
+        {
+          "type": "object",
+          "category": "sofa#chair",
+          "count": 7051
+        },
+        {
+          "type": "object",
+          "category": "stool",
+          "count": 6942
+        },
+        {
+          "type": "region",
+          "category": "bedroom",
+          "count": 6814
+        },
+        {
+          "type": "object",
+          "category": "coffee#table",
+          "count": 6808
+        },
+        {
+          "type": "object",
+          "category": "towel",
+          "count": 6712
+        },
+        {
+          "type": "object",
+          "category": "nightstand",
+          "count": 6486
+        },
+        {
+          "type": "object",
+          "category": "monitor",
+          "count": 6126
+        },
+        {
+          "type": "object",
+          "category": "pillar",
+          "count": 5551
+        },
+        {
+          "type": "object",
+          "category": "countertop",
+          "count": 5214
+        },
+        {
+          "type": "object",
+          "category": "bed",
+          "count": 5120
+        },
+        {
+          "type": "object",
+          "category": "tv",
+          "count": 5116
+        },
+        {
+          "type": "object",
+          "category": "side#table",
+          "count": 4156
+        },
+        {
+          "type": "object",
+          "category": "fireplace",
+          "count": 4100
+        },
+        {
+          "type": "object",
+          "category": "bench",
+          "count": 4008
+        },
+        {
+          "type": "object",
+          "category": "printer",
+          "count": 4002
+        },
+        {
+          "type": "object",
+          "category": "toilet",
+          "count": 3497
+        },
+        {
+          "type": "region",
+          "category": "bathroom",
+          "count": 3392
+        },
+        {
+          "type": "object",
+          "category": "counter",
+          "count": 3228
+        },
+        {
+          "type": "object",
+          "category": "bookshelf",
+          "count": 3109
+        },
+        {
+          "type": "object",
+          "category": "cushion",
+          "count": 3088
+        },
+        {
+          "type": "region",
+          "category": "living room",
+          "count": 3085
+        },
+        {
+          "type": "object",
+          "category": "handrail",
+          "count": 3068
+        },
+        {
+          "type": "object",
+          "category": "fan",
+          "count": 3016
+        },
+        {
+          "type": "object",
+          "category": "clothes",
+          "count": 2966
+        },
+        {
+          "type": "region",
+          "category": "kitchen",
+          "count": 2633
+        },
+        {
+          "type": "region",
+          "category": "dining room",
+          "count": 2625
+        },
+        {
+          "type": "object",
+          "category": "refrigerator",
+          "count": 2599
+        },
+        {
+          "type": "object",
+          "category": "microwave",
+          "count": 2440
+        },
+        {
+          "type": "object",
+          "category": "dining#table",
+          "count": 2303
+        },
+        {
+          "type": "region",
+          "category": "entryway/foyer/lobby",
+          "count": 2194
+        },
+        {
+          "type": "region",
+          "category": "lounge",
+          "count": 2184
+        },
+        {
+          "type": "object",
+          "category": "stairs",
+          "count": 2149
+        },
+        {
+          "type": "object",
+          "category": "washbasin",
+          "count": 2109
+        },
+        {
+          "type": "object",
+          "category": "bathtub",
+          "count": 2091
+        },
+        {
+          "type": "region",
+          "category": "familyroom/lounge",
+          "count": 2075
+        },
+        {
+          "type": "object",
+          "category": "stove",
+          "count": 2020
+        },
+        {
+          "type": "object",
+          "category": "ceiling#fan",
+          "count": 2016
+        },
+        {
+          "type": "object",
+          "category": "oven",
+          "count": 2001
+        },
+        {
+          "type": "object",
+          "category": "shower#wall",
+          "count": 1802
+        },
+        {
+          "type": "object",
+          "category": "sofa",
+          "count": 1748
+        },
+        {
+          "type": "region",
+          "category": "meetingroom/conferenceroom",
+          "count": 1693
+        },
+        {
+          "type": "object",
+          "category": "table#lamp",
+          "count": 1545
+        },
+        {
+          "type": "object",
+          "category": "wardrobe",
+          "count": 1523
+        },
+        {
+          "type": "object",
+          "category": "dishwasher",
+          "count": 1439
+        },
+        {
+          "type": "object",
+          "category": "whiteboard",
+          "count": 1362
+        },
+        {
+          "type": "object",
+          "category": "dresser",
+          "count": 1344
+        },
+        {
+          "type": "object",
+          "category": "footstool",
+          "count": 1235
+        },
+        {
+          "type": "object",
+          "category": "chest#of#drawers",
+          "count": 1213
+        },
+        {
+          "type": "object",
+          "category": "chandelier",
+          "count": 1167
+        },
+        {
+          "type": "object",
+          "category": "tv#stand",
+          "count": 1014
+        },
+        {
+          "type": "object",
+          "category": "step",
+          "count": 1013
+        },
+        {
+          "type": "region",
+          "category": "laundryroom/mudroom",
+          "count": 1008
+        },
+        {
+          "type": "object",
+          "category": "blinds",
+          "count": 980
+        },
+        {
+          "type": "region",
+          "category": "spa/sauna",
+          "count": 936
+        },
+        {
+          "type": "object",
+          "category": "glass#partition",
+          "count": 932
+        },
+        {
+          "type": "object",
+          "category": "wall#sconce",
+          "count": 824
+        },
+        {
+          "type": "object",
+          "category": "railing",
+          "count": 661
+        },
+        {
+          "type": "object",
+          "category": "shower#door",
+          "count": 656
+        },
+        {
+          "type": "region",
+          "category": "classroom",
+          "count": 626
+        },
+        {
+          "type": "object",
+          "category": "rack",
+          "count": 555
+        },
+        {
+          "type": "object",
+          "category": "pedestal",
+          "count": 523
+        },
+        {
+          "type": "object",
+          "category": "screen",
+          "count": 517
+        },
+        {
+          "type": "object",
+          "category": "shelving",
+          "count": 489
+        },
+        {
+          "type": "region",
+          "category": "garage",
+          "count": 478
+        },
+        {
+          "type": "region",
+          "category": "rec/game",
+          "count": 457
+        },
+        {
+          "type": "region",
+          "category": "porch/terrace/deck",
+          "count": 448
+        },
+        {
+          "type": "object",
+          "category": "pew",
+          "count": 376
+        },
+        {
+          "type": "object",
+          "category": "shower#curtain",
+          "count": 349
+        },
+        {
+          "type": "object",
+          "category": "showerhead",
+          "count": 331
+        },
+        {
+          "type": "object",
+          "category": "folding#chair",
+          "count": 325
+        },
+        {
+          "type": "object",
+          "category": "cupboard",
+          "count": 324
+        },
+        {
+          "type": "object",
+          "category": "air#conditioner",
+          "count": 296
+        },
+        {
+          "type": "object",
+          "category": "range#hood",
+          "count": 272
+        },
+        {
+          "type": "region",
+          "category": "utilityroom/toolroom",
+          "count": 246
+        },
+        {
+          "type": "object",
+          "category": "air#purifier",
+          "count": 219
+        },
+        {
+          "type": "region",
+          "category": "workout/gym/exercise",
+          "count": 213
+        },
+        {
+          "type": "object",
+          "category": "altar",
+          "count": 212
+        },
+        {
+          "type": "object",
+          "category": "vanity#cabinet",
+          "count": 204
+        },
+        {
+          "type": "object",
+          "category": "computer",
+          "count": 202
+        },
+        {
+          "type": "object",
+          "category": "beanbag#chair",
+          "count": 188
+        },
+        {
+          "type": "object",
+          "category": "shower",
+          "count": 183
+        },
+        {
+          "type": "object",
+          "category": "dress",
+          "count": 164
+        },
+        {
+          "type": "object",
+          "category": "planter",
+          "count": 138
+        },
+        {
+          "type": "object",
+          "category": "fence",
+          "count": 121
+        },
+        {
+          "type": "object",
+          "category": "display#cabinet",
+          "count": 115
+        },
+        {
+          "type": "region",
+          "category": "library",
+          "count": 101
+        },
+        {
+          "type": "object",
+          "category": "cooktop",
+          "count": 85
+        },
+        {
+          "type": "object",
+          "category": "wall#cabinet",
+          "count": 74
+        },
+        {
+          "type": "object",
+          "category": "window#blind",
+          "count": 61
+        },
+        {
+          "type": "object",
+          "category": "room#divider",
+          "count": 49
+        },
+        {
+          "type": "object",
+          "category": "bar#counter",
+          "count": 34
+        },
+        {
+          "type": "object",
+          "category": "flower#arrangement",
+          "count": 29
+        },
+        {
+          "type": "object",
+          "category": "bookcase",
+          "count": 29
+        },
+        {
+          "type": "object",
+          "category": "lectern",
+          "count": 28
+        },
+        {
+          "type": "object",
+          "category": "toaster",
+          "count": 22
+        },
+        {
+          "type": "object",
+          "category": "coffee#maker",
+          "count": 22
+        },
+        {
+          "type": "object",
+          "category": "flower#basket",
+          "count": 22
+        },
+        {
+          "type": "object",
+          "category": "computer#tower",
+          "count": 11
+        },
+        {
+          "type": "region",
+          "category": "balcony",
+          "count": 8
+        },
+        {
+          "type": "object",
+          "category": "glass#door",
+          "count": 6
+        },
+        {
+          "type": "object",
+          "category": "stair",
+          "count": 5
+        },
+        {
+          "type": "object",
+          "category": "plant#stand",
+          "count": 5
+        },
+        {
+          "type": "object",
+          "category": "wall#panel",
+          "count": 2
+        },
+        {
+          "type": "object",
+          "category": "bathrobe",
+          "count": 1
+        },
+        {
+          "type": "object",
+          "category": "vacuum#cleaner",
+          "count": 1
+        }
+      ],
+      "rule_hits_multilabel": {}
+    },
+    "stop_distance_definition": "terminal body origin to recorded target Habitat-world AABB; NWU horizontal XY point-to-box distance and separate 3D point-to-box distance",
+    "weighting": "per trajectory; rule hits are multilabel and cannot be summed as exclusions"
+  },
+  "spatial": {
+    "turn_windows": {
+      "before": {
+        "0.5": {
+          "trajectory_count": 1010010,
+          "valid_windows": 40169748,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 249392.14019623553,
+          "absolute_yaw_degrees": {
+            "mean": 8.015210458153172,
+            "p50": 2.5444437451708134e-14,
+            "p95": 69.41314374894903
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            34492823,
+            2189668,
+            2946532,
+            540725
+          ],
+          "bin_fractions": [
+            0.8586766090740724,
+            0.05451037432447921,
+            0.07335201604949078,
+            0.013461000551957657
+          ],
+          "signed_left_count": 13832393,
+          "signed_right_count": 13832819,
+          "zero_count": 12504536
+        },
+        "1.0": {
+          "trajectory_count": 1010010,
+          "valid_windows": 19838105,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 496161.1401962355,
+          "absolute_yaw_degrees": {
+            "mean": 15.30237038239947,
+            "p50": 6.361109362927034e-14,
+            "p95": 85.06192191548864
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            14597314,
+            1980761,
+            2694902,
+            565128
+          ],
+          "bin_fractions": [
+            0.7358219950947936,
+            0.09984628068053879,
+            0.13584472912105264,
+            0.028486995103614986
+          ],
+          "signed_left_count": 7856922,
+          "signed_right_count": 7856023,
+          "zero_count": 4125160
+        },
+        "2.0": {
+          "trajectory_count": 1010010,
+          "valid_windows": 9657995,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 1018276.1401962355,
+          "absolute_yaw_degrees": {
+            "mean": 27.487591140430702,
+            "p50": 3.6973948172013384e-13,
+            "p95": 94.45311550768005
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            5413427,
+            1495587,
+            2063288,
+            685693
+          ],
+          "bin_fractions": [
+            0.5605125080309111,
+            0.1548548119977283,
+            0.21363523174323448,
+            0.07099744822812602
+          ],
+          "signed_left_count": 4213248,
+          "signed_right_count": 4215803,
+          "zero_count": 1228944
+        },
+        "5.0": {
+          "trajectory_count": 1010010,
+          "valid_windows": 3553756,
+          "trajectories_without_full_window": 84941,
+          "excluded_tail_m": 2565486.1401962354,
+          "absolute_yaw_degrees": {
+            "mean": 50.35886441757658,
+            "p50": 40.87431528746106,
+            "p95": 143.29769419795048
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            1145554,
+            711487,
+            1031279,
+            665436
+          ],
+          "bin_fractions": [
+            0.322350212001049,
+            0.20020704854244353,
+            0.29019409323543877,
+            0.18724864622106863
+          ],
+          "signed_left_count": 1682512,
+          "signed_right_count": 1680250,
+          "zero_count": 190994
+        }
+      },
+      "after": {
+        "0.5": {
+          "trajectory_count": 795848,
+          "valid_windows": 31700922,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 196478.57332453108,
+          "absolute_yaw_degrees": {
+            "mean": 7.879581925755453,
+            "p50": 2.5444437451708134e-14,
+            "p95": 68.75145317817554
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            27278271,
+            1700639,
+            2340413,
+            381599
+          ],
+          "bin_fractions": [
+            0.8604882533069543,
+            0.05364635766745207,
+            0.07382791579374252,
+            0.012037473231851111
+          ],
+          "signed_left_count": 10961106,
+          "signed_right_count": 10962180,
+          "zero_count": 9777636
+        },
+        "1.0": {
+          "trajectory_count": 795848,
+          "valid_windows": 15655981,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 390958.5733245311,
+          "absolute_yaw_degrees": {
+            "mean": 15.119713313621343,
+            "p50": 6.361109362927034e-14,
+            "p95": 84.81033015159495
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            11566414,
+            1533024,
+            2139142,
+            417401
+          ],
+          "bin_fractions": [
+            0.7387856436463484,
+            0.09791938301406983,
+            0.1366341719500043,
+            0.02666080138957757
+          ],
+          "signed_left_count": 6215198,
+          "signed_right_count": 6215387,
+          "zero_count": 3225396
+        },
+        "2.0": {
+          "trajectory_count": 795848,
+          "valid_windows": 7622297,
+          "trajectories_without_full_window": 0,
+          "excluded_tail_m": 802345.5733245311,
+          "absolute_yaw_degrees": {
+            "mean": 27.24797240240513,
+            "p50": 3.562221243239139e-13,
+            "p95": 93.92261667989398
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            4315174,
+            1147420,
+            1628817,
+            530886
+          ],
+          "bin_fractions": [
+            0.5661251457401882,
+            0.1505346747837299,
+            0.21369109600426223,
+            0.06964908347181958
+          ],
+          "signed_left_count": 3326535,
+          "signed_right_count": 3330557,
+          "zero_count": 965205
+        },
+        "5.0": {
+          "trajectory_count": 795848,
+          "valid_windows": 2804824,
+          "trajectories_without_full_window": 67561,
+          "excluded_tail_m": 2022819.573324531,
+          "absolute_yaw_degrees": {
+            "mean": 50.01438157636083,
+            "p50": 40.502415701695554,
+            "p95": 142.15564385737764
+          },
+          "bins_degrees": [
+            "[0,10)",
+            "[10,45)",
+            "[45,90)",
+            "[90,∞)"
+          ],
+          "bin_counts": [
+            925914,
+            543538,
+            814684,
+            520688
+          ],
+          "bin_fractions": [
+            0.33011483073447745,
+            0.19378684723176925,
+            0.2904581535240714,
+            0.1856401685096819
+          ],
+          "signed_left_count": 1324549,
+          "signed_right_count": 1325944,
+          "zero_count": 154331
+        }
+      },
+      "method": "non-overlapping distance windows of source horizontal route; yaw unwrapped and interpolated at distance boundaries; terminal incomplete distance excluded; weighted per full window, not per trajectory; angles in degrees; positive means counterclockwise"
+    },
+    "raw_frame_speed": {
+      "before": {
+        "trajectories": 1010010,
+        "valid_intervals": 83689826,
+        "mean_mps": 0.48594356356282153,
+        "p50_mps": 0.3116139518457556,
+        "p95_mps": 1.7719745585206335,
+        "bins_mps": [
+          "[0,.05)",
+          "[.05,.1)",
+          "[.1,.25)",
+          "[.25,.5)",
+          "[.5,1)",
+          "[1,1.5)",
+          "[1.5,2)",
+          "[2,3)",
+          "[3,∞)"
+        ],
+        "bin_counts": [
+          28417131,
+          2223750,
+          9305340,
+          9212774,
+          20601271,
+          6647909,
+          7281651,
+          0,
+          0
+        ],
+        "bin_fractions": [
+          0.3395529941715974,
+          0.02657133018773393,
+          0.11118842569943926,
+          0.11008236532837337,
+          0.246162191805728,
+          0.0794350916681318,
+          0.08700760113899628,
+          0.0,
+          0.0
+        ]
+      },
+      "after": {
+        "trajectories": 795848,
+        "valid_intervals": 65505829,
+        "mean_mps": 0.48993928687856253,
+        "p50_mps": 0.31681445112110557,
+        "p95_mps": 1.7847392230239325,
+        "bins_mps": [
+          "[0,.05)",
+          "[.05,.1)",
+          "[.1,.25)",
+          "[.25,.5)",
+          "[.5,1)",
+          "[1,1.5)",
+          "[1.5,2)",
+          "[2,3)",
+          "[3,∞)"
+        ],
+        "bin_counts": [
+          22125514,
+          1729201,
+          7273180,
+          7221107,
+          16115165,
+          5193979,
+          5847683,
+          0,
+          0
+        ],
+        "bin_fractions": [
+          0.33776404844826863,
+          0.026397666076403675,
+          0.11103103511597419,
+          0.1102360982257014,
+          0.24601116031979384,
+          0.07929033307860282,
+          0.08926965873525546,
+          0.0,
+          0.0
+        ]
+      },
+      "weighting": "each original consecutive observation interval; horizontal displacement divided by recorded replay interval; no fixed 0.5-second assumption"
+    },
+    "navmesh_coverage": {
+      "weighting": "area weighted: each height-distinct 0.25 m cell contributes 0.0625 m²; scene totals are summed",
+      "grid_cells": 473689,
+      "grid_area_m2": 29605.5625,
+      "before": {
+        "trajectories": 1010010,
+        "segments": 83689826,
+        "unmapped_segments": 0,
+        "unmapped_segment_fraction": 0.0,
+        "trajectories_without_mapped_cells": 0,
+        "covered_cells": 368185,
+        "coverage_fraction": 0.7772715853650813,
+        "repeated_cells": 354123,
+        "repeated_fraction_of_covered": 0.9618072436411044,
+        "covered_area_m2": 23011.5625
+      },
+      "after": {
+        "trajectories": 795848,
+        "segments": 65505829,
+        "unmapped_segments": 0,
+        "unmapped_segment_fraction": 0.0,
+        "trajectories_without_mapped_cells": 0,
+        "covered_cells": 351325,
+        "coverage_fraction": 0.7416786119162573,
+        "repeated_cells": 334177,
+        "repeated_fraction_of_covered": 0.9511904931331389,
+        "covered_area_m2": 21957.8125
+      },
+      "lost_cells": 16860,
+      "per_scene": {
+        "kEZ7cmS4wCh": {
+          "grid_cells": 12374,
+          "before_covered": 2922,
+          "after_covered": 1386,
+          "lost_cells": 1536,
+          "before_repeated": 2167,
+          "after_repeated": 1296
+        },
+        "29hnd4uzFmX": {
+          "grid_cells": 1647,
+          "before_covered": 1591,
+          "after_covered": 1590,
+          "lost_cells": 1,
+          "before_repeated": 1581,
+          "after_repeated": 1579
+        },
+        "qoiz87JEwZ2": {
+          "grid_cells": 3298,
+          "before_covered": 2874,
+          "after_covered": 1842,
+          "lost_cells": 1032,
+          "before_repeated": 2802,
+          "after_repeated": 1682
+        },
+        "oLBMNvg9in8": {
+          "grid_cells": 2918,
+          "before_covered": 2080,
+          "after_covered": 2051,
+          "lost_cells": 29,
+          "before_repeated": 1928,
+          "after_repeated": 1896
+        },
+        "PX4nDJXEHrG": {
+          "grid_cells": 10404,
+          "before_covered": 6379,
+          "after_covered": 5559,
+          "lost_cells": 820,
+          "before_repeated": 6102,
+          "after_repeated": 5242
+        },
+        "rqfALeAoiTq": {
+          "grid_cells": 3871,
+          "before_covered": 2179,
+          "after_covered": 1724,
+          "lost_cells": 455,
+          "before_repeated": 2000,
+          "after_repeated": 1549
+        },
+        "S9hNv5qa7GM": {
+          "grid_cells": 2591,
+          "before_covered": 2373,
+          "after_covered": 2361,
+          "lost_cells": 12,
+          "before_repeated": 2307,
+          "after_repeated": 2288
+        },
+        "7y3sRwLe3Va": {
+          "grid_cells": 5100,
+          "before_covered": 4489,
+          "after_covered": 4327,
+          "lost_cells": 162,
+          "before_repeated": 4435,
+          "after_repeated": 4280
+        },
+        "YFuZgdQ5vWj": {
+          "grid_cells": 1323,
+          "before_covered": 1052,
+          "after_covered": 1048,
+          "lost_cells": 4,
+          "before_repeated": 1038,
+          "after_repeated": 1033
+        },
+        "759xd9YjKW5": {
+          "grid_cells": 3415,
+          "before_covered": 3099,
+          "after_covered": 3031,
+          "lost_cells": 68,
+          "before_repeated": 3067,
+          "after_repeated": 2992
+        },
+        "UwV83HsGsw3": {
+          "grid_cells": 5182,
+          "before_covered": 3695,
+          "after_covered": 3647,
+          "lost_cells": 48,
+          "before_repeated": 3652,
+          "after_repeated": 3565
+        },
+        "ac26ZMwG7aT": {
+          "grid_cells": 5859,
+          "before_covered": 5263,
+          "after_covered": 5261,
+          "lost_cells": 2,
+          "before_repeated": 5255,
+          "after_repeated": 5244
+        },
+        "gZ6f7yhEvPG": {
+          "grid_cells": 287,
+          "before_covered": 236,
+          "after_covered": 224,
+          "lost_cells": 12,
+          "before_repeated": 210,
+          "after_repeated": 187
+        },
+        "e9zR4mvMWw7": {
+          "grid_cells": 3065,
+          "before_covered": 2549,
+          "after_covered": 2492,
+          "lost_cells": 57,
+          "before_repeated": 2378,
+          "after_repeated": 2324
+        },
+        "ULsKaCPVFJR": {
+          "grid_cells": 2332,
+          "before_covered": 2124,
+          "after_covered": 2093,
+          "lost_cells": 31,
+          "before_repeated": 2077,
+          "after_repeated": 2039
+        },
+        "X7HyMhZNoso": {
+          "grid_cells": 5022,
+          "before_covered": 4647,
+          "after_covered": 4161,
+          "lost_cells": 486,
+          "before_repeated": 4470,
+          "after_repeated": 3904
+        },
+        "p5wJjkQkbXX": {
+          "grid_cells": 7344,
+          "before_covered": 6483,
+          "after_covered": 6452,
+          "lost_cells": 31,
+          "before_repeated": 6421,
+          "after_repeated": 6370
+        },
+        "JmbYfDe2QKZ": {
+          "grid_cells": 1635,
+          "before_covered": 1336,
+          "after_covered": 1336,
+          "lost_cells": 0,
+          "before_repeated": 1326,
+          "after_repeated": 1325
+        },
+        "RPmz2sHmrrY": {
+          "grid_cells": 505,
+          "before_covered": 272,
+          "after_covered": 267,
+          "lost_cells": 5,
+          "before_repeated": 258,
+          "after_repeated": 257
+        },
+        "5ZKStnWn8Zo": {
+          "grid_cells": 6487,
+          "before_covered": 5688,
+          "after_covered": 5621,
+          "lost_cells": 67,
+          "before_repeated": 5661,
+          "after_repeated": 5573
+        },
+        "82sE5b5pLXE": {
+          "grid_cells": 2654,
+          "before_covered": 2424,
+          "after_covered": 2341,
+          "lost_cells": 83,
+          "before_repeated": 2378,
+          "after_repeated": 2268
+        },
+        "SN83YJsR3w2": {
+          "grid_cells": 12625,
+          "before_covered": 9438,
+          "after_covered": 8982,
+          "lost_cells": 456,
+          "before_repeated": 8752,
+          "after_repeated": 8239
+        },
+        "5LpN3gDmAk7": {
+          "grid_cells": 5352,
+          "before_covered": 4713,
+          "after_covered": 4655,
+          "lost_cells": 58,
+          "before_repeated": 4691,
+          "after_repeated": 4577
+        },
+        "V2XKFyX4ASd": {
+          "grid_cells": 3564,
+          "before_covered": 2818,
+          "after_covered": 2755,
+          "lost_cells": 63,
+          "before_repeated": 2578,
+          "after_repeated": 2491
+        },
+        "r1Q1Z4BcV1o": {
+          "grid_cells": 9333,
+          "before_covered": 8301,
+          "after_covered": 8289,
+          "lost_cells": 12,
+          "before_repeated": 8267,
+          "after_repeated": 8213
+        },
+        "b8cTxDM8gDG": {
+          "grid_cells": 5133,
+          "before_covered": 4629,
+          "after_covered": 3944,
+          "lost_cells": 685,
+          "before_repeated": 4559,
+          "after_repeated": 3680
+        },
+        "YmJkqBEsHnH": {
+          "grid_cells": 618,
+          "before_covered": 405,
+          "after_covered": 400,
+          "lost_cells": 5,
+          "before_repeated": 402,
+          "after_repeated": 397
+        },
+        "JeFG25nYj2p": {
+          "grid_cells": 2623,
+          "before_covered": 2267,
+          "after_covered": 2267,
+          "lost_cells": 0,
+          "before_repeated": 2255,
+          "after_repeated": 2255
+        },
+        "rPc6DW4iMge": {
+          "grid_cells": 3761,
+          "before_covered": 2612,
+          "after_covered": 1697,
+          "lost_cells": 915,
+          "before_repeated": 2225,
+          "after_repeated": 1244
+        },
+        "q9vSo1VnCiC": {
+          "grid_cells": 3451,
+          "before_covered": 3020,
+          "after_covered": 3018,
+          "lost_cells": 2,
+          "before_repeated": 3015,
+          "after_repeated": 3011
+        },
+        "XcA2TqTSSAj": {
+          "grid_cells": 3555,
+          "before_covered": 2114,
+          "after_covered": 1357,
+          "lost_cells": 757,
+          "before_repeated": 1773,
+          "after_repeated": 1121
+        },
+        "2n8kARJN3HM": {
+          "grid_cells": 6807,
+          "before_covered": 6239,
+          "after_covered": 6231,
+          "lost_cells": 8,
+          "before_repeated": 6176,
+          "after_repeated": 6159
+        },
+        "mJXqzFtmKg4": {
+          "grid_cells": 4211,
+          "before_covered": 3760,
+          "after_covered": 3756,
+          "lost_cells": 4,
+          "before_repeated": 3754,
+          "after_repeated": 3751
+        },
+        "Z6MFQCViBuw": {
+          "grid_cells": 6272,
+          "before_covered": 5870,
+          "after_covered": 5857,
+          "lost_cells": 13,
+          "before_repeated": 5834,
+          "after_repeated": 5804
+        },
+        "wc2JMjhGNzB": {
+          "grid_cells": 7902,
+          "before_covered": 6542,
+          "after_covered": 6519,
+          "lost_cells": 23,
+          "before_repeated": 6260,
+          "after_repeated": 6198
+        },
+        "EDJbREhghzL": {
+          "grid_cells": 2340,
+          "before_covered": 1923,
+          "after_covered": 1122,
+          "lost_cells": 801,
+          "before_repeated": 1913,
+          "after_repeated": 1021
+        },
+        "5q7pvUzZiYa": {
+          "grid_cells": 4738,
+          "before_covered": 4296,
+          "after_covered": 4037,
+          "lost_cells": 259,
+          "before_repeated": 4186,
+          "after_repeated": 3774
+        },
+        "B6ByNegPMKs": {
+          "grid_cells": 21554,
+          "before_covered": 20492,
+          "after_covered": 20488,
+          "lost_cells": 4,
+          "before_repeated": 20473,
+          "after_repeated": 20457
+        },
+        "gxdoqLR6rwA": {
+          "grid_cells": 23147,
+          "before_covered": 9597,
+          "after_covered": 9191,
+          "lost_cells": 406,
+          "before_repeated": 8271,
+          "after_repeated": 7629
+        },
+        "jtcxE69GiFV": {
+          "grid_cells": 5810,
+          "before_covered": 3524,
+          "after_covered": 3519,
+          "lost_cells": 5,
+          "before_repeated": 3428,
+          "after_repeated": 3407
+        },
+        "1LXtFkjw3qL": {
+          "grid_cells": 4501,
+          "before_covered": 3817,
+          "after_covered": 3560,
+          "lost_cells": 257,
+          "before_repeated": 3733,
+          "after_repeated": 3393
+        },
+        "dhjEzFoUFzH": {
+          "grid_cells": 16347,
+          "before_covered": 10547,
+          "after_covered": 10394,
+          "lost_cells": 153,
+          "before_repeated": 9388,
+          "after_repeated": 9053
+        },
+        "QUCTc6BB5sX": {
+          "grid_cells": 7685,
+          "before_covered": 6952,
+          "after_covered": 6940,
+          "lost_cells": 12,
+          "before_repeated": 6845,
+          "after_repeated": 6820
+        },
+        "zsNo4HB9uLZ": {
+          "grid_cells": 1872,
+          "before_covered": 1634,
+          "after_covered": 1634,
+          "lost_cells": 0,
+          "before_repeated": 1631,
+          "after_repeated": 1630
+        },
+        "HxpKQynjfin": {
+          "grid_cells": 240,
+          "before_covered": 102,
+          "after_covered": 99,
+          "lost_cells": 3,
+          "before_repeated": 100,
+          "after_repeated": 96
+        },
+        "gYvKGZ5eRqb": {
+          "grid_cells": 4438,
+          "before_covered": 4237,
+          "after_covered": 4226,
+          "lost_cells": 11,
+          "before_repeated": 4185,
+          "after_repeated": 4167
+        },
+        "vyrNrziPKCB": {
+          "grid_cells": 20811,
+          "before_covered": 13113,
+          "after_covered": 11137,
+          "lost_cells": 1976,
+          "before_repeated": 12301,
+          "after_repeated": 10188
+        },
+        "s8pcmisQ38h": {
+          "grid_cells": 2851,
+          "before_covered": 2298,
+          "after_covered": 2273,
+          "lost_cells": 25,
+          "before_repeated": 2129,
+          "after_repeated": 2049
+        },
+        "8WUmhLawc2A": {
+          "grid_cells": 2326,
+          "before_covered": 1909,
+          "after_covered": 1908,
+          "lost_cells": 1,
+          "before_repeated": 1902,
+          "after_repeated": 1899
+        },
+        "aayBHfsNo7d": {
+          "grid_cells": 3235,
+          "before_covered": 2668,
+          "after_covered": 2405,
+          "lost_cells": 263,
+          "before_repeated": 2295,
+          "after_repeated": 1940
+        },
+        "VzqfbhrpDEA": {
+          "grid_cells": 10143,
+          "before_covered": 6944,
+          "after_covered": 6921,
+          "lost_cells": 23,
+          "before_repeated": 6711,
+          "after_repeated": 6664
+        },
+        "D7G3Y4RVNrH": {
+          "grid_cells": 495,
+          "before_covered": 56,
+          "after_covered": 56,
+          "lost_cells": 0,
+          "before_repeated": 53,
+          "after_repeated": 52
+        },
+        "TbHJrupSAjP": {
+          "grid_cells": 3515,
+          "before_covered": 1588,
+          "after_covered": 1586,
+          "lost_cells": 2,
+          "before_repeated": 1353,
+          "after_repeated": 1331
+        },
+        "jh4fc5c5qoQ": {
+          "grid_cells": 1494,
+          "before_covered": 1383,
+          "after_covered": 1371,
+          "lost_cells": 12,
+          "before_repeated": 1376,
+          "after_repeated": 1357
+        },
+        "EU6Fwq7SyZv": {
+          "grid_cells": 2638,
+          "before_covered": 2297,
+          "after_covered": 2293,
+          "lost_cells": 4,
+          "before_repeated": 2276,
+          "after_repeated": 2270
+        },
+        "x8F5xyUWy9e": {
+          "grid_cells": 1127,
+          "before_covered": 917,
+          "after_covered": 916,
+          "lost_cells": 1,
+          "before_repeated": 907,
+          "after_repeated": 906
+        },
+        "r47D5H71a5s": {
+          "grid_cells": 2388,
+          "before_covered": 1982,
+          "after_covered": 1979,
+          "lost_cells": 3,
+          "before_repeated": 1917,
+          "after_repeated": 1915
+        },
+        "ZMojNkEp431": {
+          "grid_cells": 3350,
+          "before_covered": 2970,
+          "after_covered": 2958,
+          "lost_cells": 12,
+          "before_repeated": 2966,
+          "after_repeated": 2952
+        },
+        "Vt2qJdWjCF2": {
+          "grid_cells": 5522,
+          "before_covered": 4891,
+          "after_covered": 4727,
+          "lost_cells": 164,
+          "before_repeated": 4834,
+          "after_repeated": 4504
+        },
+        "pLe4wQe7qrG": {
+          "grid_cells": 613,
+          "before_covered": 575,
+          "after_covered": 574,
+          "lost_cells": 1,
+          "before_repeated": 561,
+          "after_repeated": 556
+        },
+        "VFuaQ6m2Qom": {
+          "grid_cells": 11924,
+          "before_covered": 9698,
+          "after_covered": 9258,
+          "lost_cells": 440,
+          "before_repeated": 9314,
+          "after_repeated": 8568
+        },
+        "yqstnuAEVhm": {
+          "grid_cells": 3151,
+          "before_covered": 1592,
+          "after_covered": 1382,
+          "lost_cells": 210,
+          "before_repeated": 1476,
+          "after_repeated": 1208
+        },
+        "i5noydFURQK": {
+          "grid_cells": 1211,
+          "before_covered": 1003,
+          "after_covered": 991,
+          "lost_cells": 12,
+          "before_repeated": 992,
+          "after_repeated": 968
+        },
+        "17DRP5sb8fy": {
+          "grid_cells": 839,
+          "before_covered": 724,
+          "after_covered": 724,
+          "lost_cells": 0,
+          "before_repeated": 707,
+          "after_repeated": 706
+        },
+        "D7N2EKCX4Sj": {
+          "grid_cells": 8375,
+          "before_covered": 6906,
+          "after_covered": 6589,
+          "lost_cells": 317,
+          "before_repeated": 6788,
+          "after_repeated": 6171
+        },
+        "VLzqgDo317F": {
+          "grid_cells": 6051,
+          "before_covered": 4907,
+          "after_covered": 4791,
+          "lost_cells": 116,
+          "before_repeated": 4464,
+          "after_repeated": 4250
+        },
+        "ur6pFq6Qu1A": {
+          "grid_cells": 9136,
+          "before_covered": 8702,
+          "after_covered": 8685,
+          "lost_cells": 17,
+          "before_repeated": 8668,
+          "after_repeated": 8646
+        },
+        "uNb9QFRL6hY": {
+          "grid_cells": 7303,
+          "before_covered": 6247,
+          "after_covered": 6203,
+          "lost_cells": 44,
+          "before_repeated": 6172,
+          "after_repeated": 6080
+        },
+        "Uxmj2M2itWa": {
+          "grid_cells": 4542,
+          "before_covered": 3965,
+          "after_covered": 3793,
+          "lost_cells": 172,
+          "before_repeated": 3914,
+          "after_repeated": 3651
+        },
+        "PuKPg4mmafe": {
+          "grid_cells": 8763,
+          "before_covered": 7464,
+          "after_covered": 7461,
+          "lost_cells": 3,
+          "before_repeated": 7436,
+          "after_repeated": 7426
+        },
+        "sKLMLpTHeUy": {
+          "grid_cells": 4084,
+          "before_covered": 3819,
+          "after_covered": 3792,
+          "lost_cells": 27,
+          "before_repeated": 3782,
+          "after_repeated": 3720
+        },
+        "pa4otMbVnkk": {
+          "grid_cells": 8040,
+          "before_covered": 6279,
+          "after_covered": 6276,
+          "lost_cells": 3,
+          "before_repeated": 6237,
+          "after_repeated": 6224
+        },
+        "Pm6F8kyY3z2": {
+          "grid_cells": 1124,
+          "before_covered": 1074,
+          "after_covered": 1074,
+          "lost_cells": 0,
+          "before_repeated": 1072,
+          "after_repeated": 1072
+        },
+        "fzynW3qQPVF": {
+          "grid_cells": 14081,
+          "before_covered": 13056,
+          "after_covered": 11670,
+          "lost_cells": 1386,
+          "before_repeated": 12979,
+          "after_repeated": 11284
+        },
+        "JF19kD82Mey": {
+          "grid_cells": 1705,
+          "before_covered": 1464,
+          "after_covered": 1407,
+          "lost_cells": 57,
+          "before_repeated": 1447,
+          "after_repeated": 1358
+        },
+        "pRbA3pwrgk9": {
+          "grid_cells": 2668,
+          "before_covered": 2050,
+          "after_covered": 1814,
+          "lost_cells": 236,
+          "before_repeated": 1987,
+          "after_repeated": 1759
+        },
+        "cV4RVeZvu5T": {
+          "grid_cells": 1742,
+          "before_covered": 1302,
+          "after_covered": 1294,
+          "lost_cells": 8,
+          "before_repeated": 1272,
+          "after_repeated": 1260
+        },
+        "Vvot9Ly1tCj": {
+          "grid_cells": 9028,
+          "before_covered": 7907,
+          "after_covered": 7864,
+          "lost_cells": 43,
+          "before_repeated": 7887,
+          "after_repeated": 7833
+        },
+        "2t7WUuJeko7": {
+          "grid_cells": 583,
+          "before_covered": 289,
+          "after_covered": 280,
+          "lost_cells": 9,
+          "before_repeated": 275,
+          "after_repeated": 259
+        },
+        "YVUC4YcDtcY": {
+          "grid_cells": 2370,
+          "before_covered": 2121,
+          "after_covered": 2121,
+          "lost_cells": 0,
+          "before_repeated": 2118,
+          "after_repeated": 2118
+        },
+        "1pXnuDYAj8r": {
+          "grid_cells": 4503,
+          "before_covered": 3884,
+          "after_covered": 3750,
+          "lost_cells": 134,
+          "before_repeated": 3845,
+          "after_repeated": 3680
+        },
+        "sT4fr6TAbpF": {
+          "grid_cells": 3112,
+          "before_covered": 2760,
+          "after_covered": 2758,
+          "lost_cells": 2,
+          "before_repeated": 2745,
+          "after_repeated": 2740
+        },
+        "VVfe2KiqLaN": {
+          "grid_cells": 1795,
+          "before_covered": 1612,
+          "after_covered": 1552,
+          "lost_cells": 60,
+          "before_repeated": 1597,
+          "after_repeated": 1491
+        },
+        "GdvgFV5R1Z5": {
+          "grid_cells": 323,
+          "before_covered": 307,
+          "after_covered": 307,
+          "lost_cells": 0,
+          "before_repeated": 305,
+          "after_repeated": 305
+        },
+        "ARNzJeq3xxb": {
+          "grid_cells": 4995,
+          "before_covered": 4632,
+          "after_covered": 3896,
+          "lost_cells": 736,
+          "before_repeated": 4605,
+          "after_repeated": 3740
+        },
+        "gTV8FGcVJC9": {
+          "grid_cells": 8794,
+          "before_covered": 5893,
+          "after_covered": 5732,
+          "lost_cells": 161,
+          "before_repeated": 5411,
+          "after_repeated": 5221
+        },
+        "WYY7iVyf5p8": {
+          "grid_cells": 1656,
+          "before_covered": 1232,
+          "after_covered": 1119,
+          "lost_cells": 113,
+          "before_repeated": 1132,
+          "after_repeated": 980
+        },
+        "2azQ1b91cZZ": {
+          "grid_cells": 5037,
+          "before_covered": 3795,
+          "after_covered": 3778,
+          "lost_cells": 17,
+          "before_repeated": 3737,
+          "after_repeated": 3715
+        },
+        "8194nk5LbLH": {
+          "grid_cells": 1680,
+          "before_covered": 1553,
+          "after_covered": 1543,
+          "lost_cells": 10,
+          "before_repeated": 1543,
+          "after_repeated": 1524
+        },
+        "E9uDoFAP3SH": {
+          "grid_cells": 19374,
+          "before_covered": 14753,
+          "after_covered": 14566,
+          "lost_cells": 187,
+          "before_repeated": 12428,
+          "after_repeated": 12157
+        }
+      },
+      "growth_before": [
+        {
+          "seed": 20261120,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 101001,
+              "covered_cells": 310036,
+              "coverage_fraction": 0.6545138265824201
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 252503,
+              "covered_cells": 340652,
+              "coverage_fraction": 0.719146950847497
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 505005,
+              "covered_cells": 357140,
+              "coverage_fraction": 0.7539545989035
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 757508,
+              "covered_cells": 364419,
+              "coverage_fraction": 0.7693212213076512
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 1010010,
+              "covered_cells": 368185,
+              "coverage_fraction": 0.7772715853650813
+            }
+          ]
+        },
+        {
+          "seed": 20261121,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 101001,
+              "covered_cells": 315980,
+              "coverage_fraction": 0.6670621441494313
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 252503,
+              "covered_cells": 342360,
+              "coverage_fraction": 0.7227526921672236
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 505005,
+              "covered_cells": 358118,
+              "coverage_fraction": 0.7560192446943036
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 757508,
+              "covered_cells": 364371,
+              "coverage_fraction": 0.7692198889989001
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 1010010,
+              "covered_cells": 368185,
+              "coverage_fraction": 0.7772715853650813
+            }
+          ]
+        },
+        {
+          "seed": 20261122,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 101001,
+              "covered_cells": 312643,
+              "coverage_fraction": 0.6600174376014643
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 252503,
+              "covered_cells": 340597,
+              "coverage_fraction": 0.7190308409103864
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 505005,
+              "covered_cells": 357008,
+              "coverage_fraction": 0.7536759350544344
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 757508,
+              "covered_cells": 364322,
+              "coverage_fraction": 0.7691164456003834
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 1010010,
+              "covered_cells": 368185,
+              "coverage_fraction": 0.7772715853650813
+            }
+          ]
+        }
+      ],
+      "growth_after": [
+        {
+          "seed": 20261120,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 79585,
+              "covered_cells": 285649,
+              "coverage_fraction": 0.6030306804675641
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 198962,
+              "covered_cells": 318449,
+              "coverage_fraction": 0.6722744247808161
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 397924,
+              "covered_cells": 337282,
+              "coverage_fraction": 0.7120325783372635
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 596886,
+              "covered_cells": 345655,
+              "coverage_fraction": 0.7297087329450336
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 795848,
+              "covered_cells": 351325,
+              "coverage_fraction": 0.7416786119162573
+            }
+          ]
+        },
+        {
+          "seed": 20261121,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 79585,
+              "covered_cells": 289551,
+              "coverage_fraction": 0.6112681527331224
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 198962,
+              "covered_cells": 319885,
+              "coverage_fraction": 0.6753059496842865
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 397924,
+              "covered_cells": 337916,
+              "coverage_fraction": 0.7133710092486842
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 596886,
+              "covered_cells": 346350,
+              "coverage_fraction": 0.7311759403321588
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 795848,
+              "covered_cells": 351325,
+              "coverage_fraction": 0.7416786119162573
+            }
+          ]
+        },
+        {
+          "seed": 20261122,
+          "points": [
+            {
+              "fraction": 0.1,
+              "trajectories": 79585,
+              "covered_cells": 287370,
+              "coverage_fraction": 0.6066638659542443
+            },
+            {
+              "fraction": 0.25,
+              "trajectories": 198962,
+              "covered_cells": 320560,
+              "coverage_fraction": 0.6767309352760988
+            },
+            {
+              "fraction": 0.5,
+              "trajectories": 397924,
+              "covered_cells": 337797,
+              "coverage_fraction": 0.7131197895665722
+            },
+            {
+              "fraction": 0.75,
+              "trajectories": 596886,
+              "covered_cells": 346451,
+              "coverage_fraction": 0.7313891603984893
+            },
+            {
+              "fraction": 1.0,
+              "trajectories": 795848,
+              "covered_cells": 351325,
+              "coverage_fraction": 0.7416786119162573
+            }
+          ]
+        }
+      ],
+      "growth_sampling": "three independent deterministic permutations of trajectories; ceil(fraction × count); no per-scene equal weighting"
+    }
+  },
+  "recorded_duration": {
+    "trajectories": 795848,
+    "valid": 795848,
+    "missing": 0,
+    "recorded_span_sum_s": 32752914.5,
+    "method": "sum of QC-validated motion.duration_s for kept trajectories; first-to-last recorded frame span, with timestamps checked against video PTS; not container playback duration"
+  },
+  "encoding": {
+    "trajectories": 795848,
+    "stop_count": 795848,
+    "motion_count": 47004817,
+    "action_count_distribution": {
+      "bin_edges": [
+        0,
+        10,
+        20,
+        40,
+        80,
+        160,
+        320,
+        "∞"
+      ],
+      "bin_counts": [
+        3042,
+        52441,
+        194467,
+        361498,
+        178486,
+        5914,
+        0
+      ],
+      "valid": 795848,
+      "missing": 0,
+      "level": "trajectory",
+      "excludes_stop": true
+    },
+    "metrics": {
+      "step_position_m": {
+        "count": 47004817,
+        "mean": 0.01615028583276247,
+        "p50": 0.012281771217073745,
+        "p95": 0.04851007791858155
+      },
+      "step_yaw_deg": {
+        "count": 47004817,
+        "mean": 0.5621706916184167,
+        "p50": 1.0177774980683254e-13,
+        "p95": 3.0058422431004934
+      },
+      "window5_fde_m": {
+        "count": 43821425,
+        "mean": 0.025998528053501096,
+        "p50": 0.021599161276589493,
+        "p95": 0.06337492128157507
+      },
+      "window5_yaw_deg": {
+        "count": 43821425,
+        "mean": 0.9151542681852454,
+        "p50": 0.44623333394985804,
+        "p95": 3.36742440027218
+      },
+      "window5_ade_m": {
+        "count": 43821425,
+        "mean": 0.021998534551218193,
+        "p50": 0.019272339344025058,
+        "p95": 0.04647462051740573
+      },
+      "window5_distance_m": {
+        "count": 43821425,
+        "mean": 1.7629195991677675,
+        "p50": 1.399283528327942,
+        "p95": 4.388793754577634
+      },
+      "window5_duration_s": {
+        "count": 43821425,
+        "mean": 3.4206248427567107,
+        "p50": 3.5,
+        "p95": 4.5
+      },
+      "window10_fde_m": {
+        "count": 39843794,
+        "mean": 0.03912252591559221,
+        "p50": 0.029015577235491696,
+        "p95": 0.10474618421871339
+      },
+      "window10_yaw_deg": {
+        "count": 39843794,
+        "mean": 1.1268154959094305,
+        "p50": 0.7490211693850203,
+        "p95": 3.635400778548216
+      },
+      "window10_ade_m": {
+        "count": 39843794,
+        "mean": 0.028196896887536193,
+        "p50": 0.023563308776754152,
+        "p95": 0.059821237506355804
+      },
+      "window10_distance_m": {
+        "count": 39843794,
+        "mean": 3.6146121492434915,
+        "p50": 3.088884115219116,
+        "p95": 7.798123407363896
+      },
+      "window10_duration_s": {
+        "count": 39843794,
+        "mean": 6.807503233753292,
+        "p50": 7.0,
+        "p95": 8.5
+      },
+      "route_ade_m": {
+        "count": 795848,
+        "mean": 0.21534388802824728,
+        "p50": 0.12582380158809253,
+        "p95": 0.6903710044749671
+      },
+      "route_fde_m": {
+        "count": 795848,
+        "mean": 0.42395156511036497,
+        "p50": 0.23922688073501508,
+        "p95": 1.4086341013491515
+      },
+      "route_yaw_deg": {
+        "count": 795848,
+        "mean": 3.746012144966046,
+        "p50": 2.8399952182122914,
+        "p95": 9.762277835172222
+      },
+      "route_yaw_unwrapped_deg": {
+        "count": 795848,
+        "mean": 3.746012144966046,
+        "p50": 2.8399952182122914,
+        "p95": 9.762277835172222
+      },
+      "distance_m": {
+        "count": 795848,
+        "mean": 20.163280994547268,
+        "p50": 16.85006951240883,
+        "p95": 48.26712294720468
+      },
+      "duration_s": {
+        "count": 795848,
+        "mean": 41.15473620590867,
+        "p50": 38.0,
+        "p95": 82.5
+      },
+      "motion_actions_per_trajectory": {
+        "count": 795848,
+        "mean": 59.06255591519989,
+        "p50": 54.0,
+        "p95": 121.0
+      }
+    },
+    "length_strata": {
+      "short_lt_5m": {
+        "route_ade_m": {
+          "count": 67561,
+          "mean": 0.043634241360614265,
+          "p50": 0.033106730484793144,
+          "p95": 0.1048037184169616
+        },
+        "route_fde_m": {
+          "count": 67561,
+          "mean": 0.07628372420901183,
+          "p50": 0.05687747126748046,
+          "p95": 0.19382460643057695
+        },
+        "route_yaw_deg": {
+          "count": 67561,
+          "mean": 3.3585370548054088,
+          "p50": 2.493777411495988,
+          "p95": 8.719178089940154
+        },
+        "window5_fde_m": {
+          "count": 934634,
+          "mean": 0.02195048157084589,
+          "p50": 0.018354075035618277,
+          "p95": 0.051063488910175966
+        },
+        "window10_fde_m": {
+          "count": 598434,
+          "mean": 0.03218180288421177,
+          "p50": 0.02430976517135175,
+          "p95": 0.08194295278645214
+        }
+      },
+      "medium_5_to_10m": {
+        "route_ade_m": {
+          "count": 142629,
+          "mean": 0.07836984423404693,
+          "p50": 0.05877152064747532,
+          "p95": 0.19352995450046784
+        },
+        "route_fde_m": {
+          "count": 142629,
+          "mean": 0.14764658068582417,
+          "p50": 0.10913380818926381,
+          "p95": 0.38221808840399035
+        },
+        "route_yaw_deg": {
+          "count": 142629,
+          "mean": 3.478626854231428,
+          "p50": 2.5862165513926803,
+          "p95": 9.085819613689642
+        },
+        "window5_fde_m": {
+          "count": 3679156,
+          "mean": 0.02337942322205307,
+          "p50": 0.019687566248153245,
+          "p95": 0.05528418181050687
+        },
+        "window10_fde_m": {
+          "count": 2966015,
+          "mean": 0.03496438411060956,
+          "p50": 0.026748024522228128,
+          "p95": 0.09037654359127736
+        }
+      },
+      "long_gte_10m": {
+        "route_ade_m": {
+          "count": 585658,
+          "mean": 0.268510320196569,
+          "p50": 0.17575035597280456,
+          "p95": 0.786644254509829
+        },
+        "route_fde_m": {
+          "count": 585658,
+          "mean": 0.5313485282230078,
+          "p50": 0.34163083817781337,
+          "p95": 1.6095161037365617
+        },
+        "route_yaw_deg": {
+          "count": 585658,
+          "mean": 3.8558289684338907,
+          "p50": 2.9435784520699544,
+          "p95": 10.006204839904955
+        },
+        "window5_fde_m": {
+          "count": 39207635,
+          "mean": 0.0263407965206382,
+          "p50": 0.02190035581588301,
+          "p95": 0.06418998609582954
+        },
+        "window10_fde_m": {
+          "count": 36279345,
+          "mean": 0.03957696288550628,
+          "p50": 0.02931495017929079,
+          "p95": 0.10634891366218772
+        }
+      }
+    },
+    "usage": [
+      1285179,
+      2424264,
+      459628,
+      66249,
+      148773,
+      590754,
+      2784715,
+      1931,
+      388083,
+      225514,
+      1802002,
+      4396867,
+      230,
+      47628,
+      488970,
+      1349897,
+      76776,
+      91341,
+      3392,
+      520733,
+      1963335,
+      594456,
+      5784,
+      3619,
+      1531,
+      973490,
+      519535,
+      1528493,
+      222352,
+      156533,
+      742629,
+      550862,
+      18244,
+      243976,
+      976497,
+      443836,
+      85383,
+      43721,
+      411646,
+      2091594,
+      1470238,
+      1851,
+      945278,
+      917312,
+      7703,
+      146820,
+      1271668,
+      921137,
+      798797,
+      802548,
+      246596,
+      1173455,
+      75910,
+      656,
+      395703,
+      5599258,
+      607,
+      584419,
+      738411,
+      455570,
+      52801,
+      587043,
+      468,
+      1080126
+    ],
+    "used_code_count": 64,
+    "usage_fraction": 1.0,
+    "entropy_bits": 5.005859284339787,
+    "effective_codes": 32.130227355646205,
+    "top10_fraction": 0.5405969988139726,
+    "micro_counts": {
+      "gt": {
+        "all": 0,
+        "first": 0,
+        "last": 0,
+        "last3": 0
+      },
+      "decoded": {
+        "all": 0,
+        "first": 0,
+        "last": 0,
+        "last3": 0
+      }
+    },
+    "last3_valid_motion_count": 2387544,
+    "micro_centers": 0,
+    "action_types": {
+      "straight": 36507893,
+      "turning_translation": 99668,
+      "pure_rotation": 10397256,
+      "micro": 0
+    },
+    "weighting": "step metrics per action; windows overlap and are weighted per valid full window; route ADE averages post-action nodes, excluding the zero-error start; route errors per trajectory; final short tails omitted; all errors use one sequence, no GT correction in open loop",
+    "length_bins": "short <5 m; medium 5–<10 m; long ≥10 m",
+    "action_type_thresholds": "translation >0.1 m and |yaw| >10°; STOP counted separately",
+    "original_motion": {
+      "all": 19061227,
+      "first": 795847,
+      "last": 562482,
+      "last3": 754957,
+      "motion_count": 65505829,
+      "last3_valid_motion_count": 2387544
+    }
+  }
+}
